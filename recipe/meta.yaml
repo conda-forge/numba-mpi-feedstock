@@ -1,5 +1,5 @@
 {% set name = "numba-mpi" %}
-{% set version = "1.5.0" %}
+{% set version = "1.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 9b48227c471082400fd0abd86ce3290cc981a23589443f1eb1f9237b67f12cfd
+  sha256: fb66a458b8343045a82994d6e61d9d6662b7901c3d0d6ebb9a25d215f2a7e1e2
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
